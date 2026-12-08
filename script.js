@@ -4,7 +4,7 @@ $(document).ready(function () {
     // Fecha y hora de lanzamiento
     // 7 de diciembre de 2026 a las 00:00
     const targetDate = moment.tz(
-        "2026-12-07 00:00:00",
+        "2026-12-14 00:00:00",
         "America/Mexico_City"
     );
 
